@@ -1,0 +1,8 @@
+mkdir API-hono
+
+git init
+git branch -m master main
+git config --global --list
+
+git config --global user.name "<nome no github>"
+git config --global
